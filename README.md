@@ -45,7 +45,7 @@ Get from clone to running app in a few commands:
 
 ```bash
 git clone https://github.com/vybenetwork/solana-top-traders-api.git
-cd solana-top-traders-wallets-and-tokens-api
+cd solana-top-traders-api
 npm install
 cp .env.example .env
 # Edit .env and set VYBE_API_KEY=your_api_key_here
@@ -173,7 +173,7 @@ The Express server in `src/server.ts` exposes:
 
 ```bash
 git clone https://github.com/vybenetwork/solana-top-traders-api.git
-cd solana-top-traders-wallets-and-tokens-api
+cd solana-top-traders-api
 ```
 
 ### 2. Install dependencies
@@ -208,7 +208,7 @@ TUNNEL=1 npm start
 ## Project Structure
 
 ```text
-solana-top-traders-wallets-and-tokens-api/
+solana-top-traders-api/
 ├── .env.example           # Copy to .env, fill in VYBE_API_KEY (and optional SOLANA_RPC_URL, PORT, TUNNEL)
 ├── tsconfig.json          # TypeScript config for backend
 ├── tsconfig.frontend.json # TypeScript config for frontend (builds public/app.js)
