@@ -1,108 +1,38 @@
 # Solana Top Traders API
 
-> This file is the text of the site in one place. For the short index, use llms.txt.
+> This file is the text of the site in one place. For the short index, use https://solana-top-traders-api.vybenetwork.com/llms.txt.
+
+# Home
+Source: https://solana-top-traders-api.vybenetwork.com/
 
 > Discover top Solana traders by token mint or wallet with Vybe Solana API leaderboards, realized PnL, trade context, holder snapshots and exportable rankings.
 
-# Solana Top Traders API
-Source: https://solana-top-traders-api.vybenetwork.com/
+This is a free demo that showcases the Vybe trader endpoints. Open it in the browser to test and demo them. Nothing to install. The linked docs pages are the Markdown versions.
 
-Discover top Solana traders by token mint or wallet with Vybe Solana API leaderboards, realized PnL, trade context, holder snapshots and exportable rankings.
+## What this demo shows
+Look up a mint for its top PnL traders, or a wallet for its rank among top traders and its own profit and loss. Realized PnL, volume, and trade count follow the window you pick, on every row. Windows in the tables are 1d, 7d, and 30d.
 
-Vybe Top traders
+- Mint leaderboard: wallets ranked by realized PnL on the mint you enter.
+- Wallet rank: where that wallet sits on the top-trader list for the window.
+- Realized PnL: realized and unrealized PnL, volume, and trade count.
+- Wallet detail: per-wallet profit and loss when the lookup is a wallet address.
 
-## Trader leaderboards by mint or wallet
+## Endpoints this demo calls
+- Top Traders API: `GET /v4/wallets/top-traders`
+- Historical Trades API: `GET /v4/trades`
+- Token Details API: `GET /v4/tokens/{mintAddress}`
+- Top Token Holders API: `GET /v4/tokens/{mintAddress}/top-holders`
+- Labeled Programs API: `GET /v4/programs/labeled-program-accounts`
 
-This free demo showcases the trader endpoints. Look up a mint for its top PnL traders, or a wallet for its rank and its own profit and loss. PnL, volume, and trade count follow the window you pick, on every row.
+The demo page is free to use. Top Traders is on the Free plan, the lowest tier. A free API key starts the first calls. Paid plans raise the rate limit.
 
-Windows in the tables are 1d, 7d, and 30d. A mint ranks traders on that token, and a wallet returns its own result for the window you chose. A free API key on Vybe is enough to start. Paid plans raise the rate limit.
+## Demo
+- [Solana Top Traders API](https://solana-top-traders-api.vybenetwork.com/): Free browser demo of the trader endpoints. Look up a mint or a wallet for 1d, 7d, or 30d.
 
-### Endpoints Used:
-
-- Top Traders API `GET /v4/wallets/top-traders``
-
-- Historical Trades API `GET /v4/trades``
-
-- Token Details API `GET /v4/tokens/{mintAddress}``
-
-- Top Token Holders API `GET /v4/tokens/{mintAddress}/top-holders``
-
-- Labeled Programs API `GET /v4/programs/labeled-program-accounts``
-
-### Mint leaderboard
-
-Wallets ranked by realized PnL on the mint you enter.
-
-### Wallet rank
-
-Where that wallet sits on the top-trader list for the window.
-
-### Realized PnL
-
-Realized and unrealized PnL, volume, and trade count.
-
-### Wallet detail
-
-Per-wallet profit and loss when the lookup is a wallet address.
-
-Also answered here
-
-### What can I look up?
-
-A mint's top PnL traders, or a wallet's rank and its own profit and loss, for 1d, 7d, or 30d.
-
-### How do I get a Vybe API key?
-
-Generate a free API key on Vybe. A free key starts your first calls. Paid plans raise the rate limit.
-
-### Is Top Traders on the free plan?
-
-Yes. The Free plan includes Top Traders, the lowest tier. A free key can call this board.
-
-## Remote Filters
-
-## Token Stats & Metadata
-
-## 30 Days
-
-## Profitable traders by activity (Last 30 Days)
-
-—
-
-### Share of total trades
-
-ⓘ
-Slice size is share of trade count among profitable traders, not number of traders.
-
-### Trades count distribution (Last 30 Days)
-
-#### Methodology
-
-#### Scope
-
-## Profitable traders by volume (Last 30 Days)
-
-—
-
-### Share of total volume
-
-ⓘ
-Slice size is each band’s share of traded dollars in the top list; when ≤$0 PnL traders are present, they fill the fourth band (max four slices).
-
-### PnL distribution
-
-#### Methodology
-
-#### Scope
-
-## Top Traders (By Realized PnL, 30d)
-
-### Top trader
-
-### Wallet PnL summary
-
-## Top PnL Traders (By Token)
-
-### Top PnL traders
-
-## Error
+## Docs
+- [Top Traders & PnL Guide](https://docs.vybenetwork.com/docs/top-traders-pnl.md)
+- [Top Traders API](https://docs.vybenetwork.com/reference/get_top_traders_v4.md)
+- [Historical Trades API](https://docs.vybenetwork.com/reference/get_trade_data_program_v4.md)
+- [Token Details API](https://docs.vybenetwork.com/reference/get_token_details_v4.md)
+- [Top Token Holders API](https://docs.vybenetwork.com/reference/get_top_holders_v4.md)
+- [Labeled Programs API](https://docs.vybenetwork.com/reference/get_known_program_accounts_v4.md)
