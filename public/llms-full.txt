@@ -9,7 +9,7 @@ Source: https://solana-top-traders-api.vybenetwork.com/
 
 Discover top Solana traders by token mint or wallet with Vybe Solana API leaderboards, realized PnL, trade context, holder snapshots and exportable rankings.
 
-VybeTop traders
+Vybe Top traders
 
 ## Trader leaderboards by mint or wallet
 
@@ -19,15 +19,15 @@ Windows in the tables are 1d, 7d, and 30d. A mint ranks traders on that token, a
 
 ### Endpoints Used:
 
-- Top Traders API `GET /v4/wallets/top-traders`
+- Top Traders API `GET /v4/wallets/top-traders``
 
-- Historical Trades API `GET /v4/trades`
+- Historical Trades API `GET /v4/trades``
 
-- Token Details API `GET /v4/tokens/{mintAddress}`
+- Token Details API `GET /v4/tokens/{mintAddress}``
 
-- Top Token Holders API `GET /v4/tokens/{mintAddress}/top-holders`
+- Top Token Holders API `GET /v4/tokens/{mintAddress}/top-holders``
 
-- Labeled Programs API `GET /v4/programs/labeled-program-accounts`
+- Labeled Programs API `GET /v4/programs/labeled-program-accounts``
 
 ### Mint leaderboard
 
