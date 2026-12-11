@@ -1,0 +1,108 @@
+# Solana Top Traders API
+
+> This file is the text of the site in one place. For the short index, use llms.txt.
+
+> Discover top Solana traders by token mint or wallet with Vybe Solana API leaderboards, realized PnL, trade context, holder snapshots and exportable rankings.
+
+# Solana Top Traders API
+Source: https://solana-top-traders-api.vybenetwork.com/
+
+Discover top Solana traders by token mint or wallet with Vybe Solana API leaderboards, realized PnL, trade context, holder snapshots and exportable rankings.
+
+VybeTop traders
+
+## Trader leaderboards by mint or wallet
+
+This free demo showcases the trader endpoints. Look up a mint for its top PnL traders, or a wallet for its rank and its own profit and loss. PnL, volume, and trade count follow the window you pick, on every row.
+
+Windows in the tables are 1d, 7d, and 30d. A mint ranks traders on that token, and a wallet returns its own result for the window you chose. A free API key on Vybe is enough to start. Paid plans raise the rate limit.
+
+### Endpoints Used:
+
+- Top Traders API `GET /v4/wallets/top-traders`
+
+- Historical Trades API `GET /v4/trades`
+
+- Token Details API `GET /v4/tokens/{mintAddress}`
+
+- Top Token Holders API `GET /v4/tokens/{mintAddress}/top-holders`
+
+- Labeled Programs API `GET /v4/programs/labeled-program-accounts`
+
+### Mint leaderboard
+
+Wallets ranked by realized PnL on the mint you enter.
+
+### Wallet rank
+
+Where that wallet sits on the top-trader list for the window.
+
+### Realized PnL
+
+Realized and unrealized PnL, volume, and trade count.
+
+### Wallet detail
+
+Per-wallet profit and loss when the lookup is a wallet address.
+
+Also answered here
+
+### What can I look up?
+
+A mint's top PnL traders, or a wallet's rank and its own profit and loss, for 1d, 7d, or 30d.
+
+### How do I get a Vybe API key?
+
+Generate a free API key on Vybe. A free key starts your first calls. Paid plans raise the rate limit.
+
+### Is Top Traders on the free plan?
+
+Yes. The Free plan includes Top Traders, the lowest tier. A free key can call this board.
+
+## Remote Filters
+
+## Token Stats & Metadata
+
+## 30 Days
+
+## Profitable traders by activity (Last 30 Days)
+
+—
+
+### Share of total trades
+
+ⓘ
+Slice size is share of trade count among profitable traders, not number of traders.
+
+### Trades count distribution (Last 30 Days)
+
+#### Methodology
+
+#### Scope
+
+## Profitable traders by volume (Last 30 Days)
+
+—
+
+### Share of total volume
+
+ⓘ
+Slice size is each band’s share of traded dollars in the top list; when ≤$0 PnL traders are present, they fill the fourth band (max four slices).
+
+### PnL distribution
+
+#### Methodology
+
+#### Scope
+
+## Top Traders (By Realized PnL, 30d)
+
+### Top trader
+
+### Wallet PnL summary
+
+## Top PnL Traders (By Token)
+
+### Top PnL traders
+
+## Error
