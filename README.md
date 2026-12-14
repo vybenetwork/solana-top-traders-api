@@ -12,7 +12,7 @@
 
 This repository demonstrates how to use the Vybe Solana Top Traders and Trades APIs to fetch, rank, and explore high-performing wallets by either token mint (**token mode**) or wallet query (**wallet mode**). It includes a production-ready Node.js backend and a modern frontend that show how to integrate Vybe’s top-trader leaderboard, token metadata, trade context, and holders data to build a practical trader discovery UI.
 
-Try the live demo: [`https://solana-top-traders-api.vybenetwork.com`](https://solana-top-traders-api.vybenetwork.com?utm_source=top-traders-api-readme&utm_medium=referral)
+Try the live demo: [https://solana-top-traders-api.vybenetwork.com](https://solana-top-traders-api.vybenetwork.com?utm_source=top-traders-api-readme&utm_medium=referral)
 
 Use this project as a reference implementation or starter kit for building Solana trader discovery tools, wallet intelligence dashboards, and PnL/flow analysis products powered by Vybe’s high-performance Solana data APIs.
 
@@ -63,7 +63,7 @@ Then open **http://localhost:3000**, choose **Token** or **Wallet** mode, and cl
 | `PORT`           | No       | HTTP server port                                                | `3000`                                 |
 | `TUNNEL`         | No       | Set to `1` to run behind a Cloudflare Tunnel                     | `1`                                    |
 
-Get your API key at [`https://vybe.fyi/api-pricing`](https://vybe.fyi/api-pricing?utm_source=top-traders-api-readme&utm_medium=referral).
+Get your API key at [https://vybe.fyi/api-pricing](https://vybe.fyi/api-pricing?utm_source=top-traders-api-readme&utm_medium=referral).
 
 ---
 
